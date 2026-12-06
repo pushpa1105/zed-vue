@@ -1,0 +1,99 @@
+/*
+ * Design tokens.
+ *
+ * Two independent axes:
+ *   1. Color mode  -> `.dark` class on <html>               (light / dark / system)
+ *   2. Accent      -> `data-accent` attribute on <html>     (brand palette)
+ *
+ * Components never use raw colors: they use semantic tokens (`bg-primary`, `text-muted-foreground`, ...)
+ * which Tailwind maps to these variables in main.css (`@theme inline`).
+ * Adding a new theme = adding a block of variables here. See docs/guides/theming.md
+ */
+
+:root {
+  --radius: 0.625rem;
+
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0.01 265);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--foreground);
+  --secondary: oklch(0.965 0.005 265);
+  --secondary-foreground: oklch(0.21 0.01 265);
+  --muted: oklch(0.965 0.005 265);
+  --muted-foreground: oklch(0.52 0.015 265);
+  --accent: oklch(0.955 0.01 265);
+  --accent-foreground: oklch(0.21 0.01 265);
+  --destructive: oklch(0.577 0.245 27.3);
+  --destructive-foreground: oklch(0.985 0 0);
+  --success: oklch(0.6 0.15 155);
+  --success-foreground: oklch(0.985 0 0);
+  --border: oklch(0.92 0.005 265);
+  --input: oklch(0.92 0.005 265);
+
+  /* accent-driven (default: indigo) */
+  --primary: oklch(0.51 0.23 277);
+  --primary-foreground: oklch(0.985 0 0);
+  --ring: oklch(0.51 0.23 277 / 60%);
+}
+
+.dark {
+  --background: oklch(0.16 0.01 265);
+  --foreground: oklch(0.97 0.003 265);
+  --card: oklch(0.2 0.012 265);
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.2 0.012 265);
+  --popover-foreground: var(--foreground);
+  --secondary: oklch(0.27 0.012 265);
+  --secondary-foreground: oklch(0.97 0.003 265);
+  --muted: oklch(0.27 0.012 265);
+  --muted-foreground: oklch(0.71 0.015 265);
+  --accent: oklch(0.27 0.012 265);
+  --accent-foreground: oklch(0.97 0.003 265);
+  --destructive: oklch(0.65 0.2 25);
+  --success: oklch(0.7 0.15 155);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+
+  --primary: oklch(0.67 0.18 277);
+  --primary-foreground: oklch(0.15 0.01 265);
+  --ring: oklch(0.67 0.18 277 / 60%);
+}
+
+/* ── Accent palettes ─────────────────────────────────────────────────────── */
+
+[data-accent='emerald'] {
+  --primary: oklch(0.56 0.15 162);
+  --ring: oklch(0.56 0.15 162 / 60%);
+}
+[data-accent='rose'] {
+  --primary: oklch(0.59 0.22 12);
+  --ring: oklch(0.59 0.22 12 / 60%);
+}
+[data-accent='amber'] {
+  --primary: oklch(0.7 0.17 65);
+  --primary-foreground: oklch(0.2 0.03 65);
+  --ring: oklch(0.7 0.17 65 / 60%);
+}
+[data-accent='sky'] {
+  --primary: oklch(0.6 0.15 237);
+  --ring: oklch(0.6 0.15 237 / 60%);
+}
+
+.dark[data-accent='emerald'] {
+  --primary: oklch(0.7 0.15 162);
+  --ring: oklch(0.7 0.15 162 / 60%);
+}
+.dark[data-accent='rose'] {
+  --primary: oklch(0.69 0.19 12);
+  --ring: oklch(0.69 0.19 12 / 60%);
+}
+.dark[data-accent='amber'] {
+  --primary: oklch(0.79 0.16 70);
+  --ring: oklch(0.79 0.16 70 / 60%);
+}
+.dark[data-accent='sky'] {
+  --primary: oklch(0.72 0.14 237);
+  --ring: oklch(0.72 0.14 237 / 60%);
+}

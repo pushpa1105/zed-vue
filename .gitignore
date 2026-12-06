@@ -1,0 +1,34 @@
+# deps
+node_modules
+
+# build / caches
+dist
+dist-ssr
+coverage
+*.tsbuildinfo
+.eslintcache
+.vitest
+
+# e2e
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# env (commit only .env, .env.example and mode files without secrets)
+*.local
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.suo
+*.sw?

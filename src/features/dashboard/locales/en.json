@@ -1,0 +1,10 @@
+{
+  "title": "Dashboard",
+  "greeting": "Welcome back, {name}",
+  "updatedAt": "Updated at {time}",
+  "refresh": "Refresh",
+  "activeUsers": "Active users",
+  "revenue": "Revenue",
+  "conversion": "Conversion rate",
+  "todosDone": "Todos completed"
+}

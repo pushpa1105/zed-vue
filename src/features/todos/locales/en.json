@@ -1,0 +1,29 @@
+{
+  "title": "Todos",
+  "remaining": "Nothing left to do | 1 item left | {count} items left",
+  "newLabel": "New todo",
+  "placeholder": "What needs to be done?",
+  "created": "Todo created",
+  "deleted": "Todo deleted",
+  "createdAt": "Created {date}",
+  "markActive": "Mark as active",
+  "markCompleted": "Mark as completed",
+  "filterLabel": "Filter todos",
+  "filters": {
+    "all": "All",
+    "active": "Active",
+    "completed": "Completed"
+  },
+  "empty": {
+    "title": "No todos here",
+    "body": "Create one above, or switch filters."
+  },
+  "deleteConfirm": {
+    "title": "Delete this todo?",
+    "body": "This action cannot be undone."
+  },
+  "validation": {
+    "titleMin": "Use at least 3 characters",
+    "titleMax": "Use at most 120 characters"
+  }
+}

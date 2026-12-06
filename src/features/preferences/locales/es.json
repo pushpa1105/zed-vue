@@ -1,0 +1,14 @@
+{
+  "title": "Ajustes",
+  "appearance": "Apariencia",
+  "appearanceHint": "Se guarda en este dispositivo y se aplica antes de pintar la página.",
+  "colorMode": "Modo de color",
+  "accent": "Color de acento",
+  "language": "Idioma",
+  "toggleTheme": "Cambiar modo oscuro",
+  "modes": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "auto": "Sistema"
+  }
+}

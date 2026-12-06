@@ -1,0 +1,48 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "retry": "Try again",
+    "back": "Back",
+    "loading": "Loading…",
+    "goHome": "Go home"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "todos": "Todos",
+    "settings": "Settings",
+    "skipToContent": "Skip to content",
+    "toggleMenu": "Toggle menu"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "network": "Network error. Check your connection.",
+    "unauthorized": "Your session has expired. Please sign in again.",
+    "notFound": "We couldn't find what you were looking for."
+  },
+  "home": {
+    "title": "Home",
+    "headline": "An enterprise-ready Vue starter",
+    "lead": "Feature-based architecture, file-based routing, typed APIs, theming and i18n — wired up and documented.",
+    "cta": "Open the dashboard",
+    "secondaryCta": "Customize appearance",
+    "features": {
+      "routing": { "title": "File-based routing", "body": "Pages colocated with their feature, fully typed route names and params." },
+      "data": { "title": "Server state", "body": "Pinia Colada caching, deduping and invalidation, validated with zod." },
+      "theme": { "title": "Theming", "body": "Light, dark and system modes with switchable accent palettes." },
+      "i18n": { "title": "i18n", "body": "Lazy-loaded, precompiled, type-safe messages with RTL support." }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has been moved."
+  },
+  "errorBoundary": {
+    "title": "This section failed to load",
+    "body": "An unexpected error occurred. You can try again."
+  }
+}

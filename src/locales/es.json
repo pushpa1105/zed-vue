@@ -1,0 +1,48 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "retry": "Reintentar",
+    "back": "Volver",
+    "loading": "Cargando…",
+    "goHome": "Ir al inicio"
+  },
+  "nav": {
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "todos": "Tareas",
+    "settings": "Ajustes",
+    "skipToContent": "Saltar al contenido",
+    "toggleMenu": "Mostrar menú"
+  },
+  "errors": {
+    "generic": "Algo salió mal.",
+    "network": "Error de red. Revisa tu conexión.",
+    "unauthorized": "Tu sesión ha expirado. Inicia sesión de nuevo.",
+    "notFound": "No encontramos lo que buscabas."
+  },
+  "home": {
+    "title": "Inicio",
+    "headline": "Un starter de Vue listo para empresas",
+    "lead": "Arquitectura por features, rutas basadas en archivos, APIs tipadas, temas e i18n — configurado y documentado.",
+    "cta": "Abrir el panel",
+    "secondaryCta": "Personalizar apariencia",
+    "features": {
+      "routing": { "title": "Rutas por archivos", "body": "Páginas junto a su feature, con nombres y parámetros tipados." },
+      "data": { "title": "Estado del servidor", "body": "Caché, deduplicación e invalidación con Pinia Colada, validado con zod." },
+      "theme": { "title": "Temas", "body": "Modos claro, oscuro y del sistema con paletas de acento." },
+      "i18n": { "title": "i18n", "body": "Mensajes tipados, precompilados y cargados bajo demanda, con soporte RTL." }
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "body": "La página que buscas no existe o se ha movido."
+  },
+  "errorBoundary": {
+    "title": "No se pudo cargar esta sección",
+    "body": "Ocurrió un error inesperado. Puedes intentarlo de nuevo."
+  }
+}

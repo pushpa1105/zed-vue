@@ -1,0 +1,14 @@
+{
+  "title": "Sign in",
+  "subtitle": "Welcome back. Enter your credentials to continue.",
+  "email": "Email",
+  "password": "Password",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "account": "Account",
+  "demoHint": "Demo: demo{'@'}example.com / password123",
+  "validation": {
+    "email": "Enter a valid email address",
+    "passwordMin": "Password must be at least 8 characters"
+  }
+}

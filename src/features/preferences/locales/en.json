@@ -1,0 +1,14 @@
+{
+  "title": "Settings",
+  "appearance": "Appearance",
+  "appearanceHint": "Saved on this device and applied before the page paints.",
+  "colorMode": "Color mode",
+  "accent": "Accent color",
+  "language": "Language",
+  "toggleTheme": "Toggle dark mode",
+  "modes": {
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "System"
+  }
+}

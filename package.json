@@ -1,0 +1,94 @@
+{
+  "name": "zed-vue",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.16.1",
+  "description": "Enterprise-grade, feature-based Vue 3 starter",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:staging": "vite build --mode staging",
+    "preview": "vite preview",
+    "analyze": "vite build --mode analyze",
+    "typecheck": "vue-tsc --build",
+    "lint": "oxlint && eslint . --cache",
+    "lint:fix": "oxlint --fix && eslint . --cache --fix",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "knip": "node --env-file=scripts/knip.env ./node_modules/knip/bin/knip.js",
+    "validate": "pnpm lint && pnpm typecheck && pnpm test:run && pnpm build",
+    "new:feature": "node scripts/new-feature.mjs",
+    "prepare": "simple-git-hooks"
+  },
+  "dependencies": {
+    "@pinia/colada": "^1.4.9",
+    "@unhead/vue": "^3.5.2",
+    "@vue/devtools-api": "^8.2.1",
+    "@vueuse/core": "^15.1.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "ofetch": "^1.5.1",
+    "pinia": "^4.1.0",
+    "reka-ui": "^2.11.0",
+    "tailwind-merge": "^3.7.1",
+    "vue": "^3.5.46",
+    "vue-i18n": "^11.4.23",
+    "vue-router": "^5.5.1",
+    "vue-sonner": "^2.0.9",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^10.0.0",
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@iconify-json/lucide": "^1.2.159",
+    "@intlify/unplugin-vue-i18n": "^11.2.8",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tsconfig/node24": "^24.0.6",
+    "@types/node": "^26.6.7",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitest/coverage-v8": "^5.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/tsconfig": "^0.9.1",
+    "eslint": "^10.15.0",
+    "eslint-plugin-oxlint": "^1.95.0",
+    "happy-dom": "^21.0.4",
+    "knip": "^6.48.0",
+    "lint-staged": "^17.6.2",
+    "msw": "^3.0.7",
+    "oxlint": "^1.95.0",
+    "rollup-plugin-visualizer": "^7.3.0",
+    "simple-git-hooks": "^2.14.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "unplugin-icons": "^24.0.0",
+    "vite": "^8.3.8",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vitest": "^5.1.1",
+    "vue-tsc": "^3.3.14"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "simple-git-hooks",
+      "msw"
+    ]
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm exec lint-staged",
+    "commit-msg": "pnpm exec commitlint --edit $1"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

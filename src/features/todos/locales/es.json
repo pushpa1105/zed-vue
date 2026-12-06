@@ -1,0 +1,29 @@
+{
+  "title": "Tareas",
+  "remaining": "No queda nada | Queda 1 tarea | Quedan {count} tareas",
+  "newLabel": "Nueva tarea",
+  "placeholder": "¿Qué hay que hacer?",
+  "created": "Tarea creada",
+  "deleted": "Tarea eliminada",
+  "createdAt": "Creada el {date}",
+  "markActive": "Marcar como activa",
+  "markCompleted": "Marcar como completada",
+  "filterLabel": "Filtrar tareas",
+  "filters": {
+    "all": "Todas",
+    "active": "Activas",
+    "completed": "Completadas"
+  },
+  "empty": {
+    "title": "No hay tareas",
+    "body": "Crea una arriba o cambia el filtro."
+  },
+  "deleteConfirm": {
+    "title": "¿Eliminar esta tarea?",
+    "body": "Esta acción no se puede deshacer."
+  },
+  "validation": {
+    "titleMin": "Usa al menos 3 caracteres",
+    "titleMax": "Usa como máximo 120 caracteres"
+  }
+}

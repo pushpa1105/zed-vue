@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+    groups:
+      vue:
+        patterns: [vue, 'vue-*', '@vue/*', pinia, '@pinia/*', vue-router, '@vueuse/*']
+      build:
+        patterns: [vite, 'vite-*', '@vitejs/*', vitest, '@vitest/*', typescript, vue-tsc]
+      lint:
+        patterns: [eslint, 'eslint-*', '@antfu/eslint-config', oxlint]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

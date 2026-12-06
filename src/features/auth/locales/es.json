@@ -1,0 +1,14 @@
+{
+  "title": "Iniciar sesión",
+  "subtitle": "Bienvenido de nuevo. Introduce tus credenciales para continuar.",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "signIn": "Iniciar sesión",
+  "signOut": "Cerrar sesión",
+  "account": "Cuenta",
+  "demoHint": "Demo: demo{'@'}example.com / password123",
+  "validation": {
+    "email": "Introduce un correo válido",
+    "passwordMin": "La contraseña debe tener al menos 8 caracteres"
+  }
+}

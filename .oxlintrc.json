@@ -1,0 +1,55 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "vue",
+    "vitest",
+    "promise"
+  ],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "perf": "warn"
+  },
+  "env": {
+    "browser": true,
+    "es2024": true
+  },
+  "rules": {
+    "no-console": [
+      "warn",
+      {
+        "allow": [
+          "warn",
+          "error"
+        ]
+      }
+    ],
+    "typescript/no-explicit-any": "warn",
+    "import/no-cycle": "error",
+    "unicorn/no-array-for-each": "off",
+    "unicorn/prefer-node-protocol": "error",
+    "import/no-unassigned-import": "off"
+  },
+  "ignorePatterns": [
+    "dist",
+    "coverage",
+    "public/mockServiceWorker.js",
+    "src/types/typed-router.d.ts"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "scripts/**",
+        "*.config.*",
+        "e2e/**"
+      ],
+      "rules": {
+        "no-console": "off"
+      }
+    }
+  ]
+}

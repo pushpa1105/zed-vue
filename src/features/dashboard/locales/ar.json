@@ -1,0 +1,10 @@
+{
+  "title": "لوحة التحكم",
+  "greeting": "مرحبًا بعودتك، {name}",
+  "updatedAt": "آخر تحديث {time}",
+  "refresh": "تحديث",
+  "activeUsers": "المستخدمون النشطون",
+  "revenue": "الإيرادات",
+  "conversion": "معدل التحويل",
+  "todosDone": "المهام المكتملة"
+}

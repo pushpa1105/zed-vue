@@ -1,0 +1,10 @@
+{
+  "title": "Panel",
+  "greeting": "Hola de nuevo, {name}",
+  "updatedAt": "Actualizado a las {time}",
+  "refresh": "Actualizar",
+  "activeUsers": "Usuarios activos",
+  "revenue": "Ingresos",
+  "conversion": "Tasa de conversión",
+  "todosDone": "Tareas completadas"
+}

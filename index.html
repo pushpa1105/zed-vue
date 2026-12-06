@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="%VITE_APP_NAME%" />
+    <title>%VITE_APP_NAME%</title>
+    <!--
+      Apply the persisted theme before first paint to avoid a flash of the wrong theme.
+      Keys must match src/shared/config/storage-keys.ts.
+    -->
+    <script>
+      (function () {
+        try {
+          var mode = localStorage.getItem('zed:color-mode') || 'auto'
+          var dark = mode === 'dark' || (mode === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
+          var root = document.documentElement
+          root.classList.toggle('dark', dark)
+          var accent = localStorage.getItem('zed:accent') || 'indigo'
+          root.dataset.accent = accent
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>This application requires JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
