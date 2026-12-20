@@ -28,20 +28,20 @@
     "prepare": "simple-git-hooks"
   },
   "dependencies": {
-    "@pinia/colada": "^1.4.9",
+    "@pinia/colada": "^2.0.3",
     "@unhead/vue": "^3.5.2",
     "@vue/devtools-api": "^8.2.1",
     "@vueuse/core": "^15.1.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "ofetch": "^1.5.1",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "reka-ui": "^2.11.0",
     "tailwind-merge": "^3.7.1",
-    "vue": "^3.5.46",
-    "vue-i18n": "^11.4.23",
-    "vue-router": "^5.5.1",
-    "vue-sonner": "^2.0.9",
+    "vue": "^3.5.47",
+    "vue-i18n": "^11.5.2",
+    "vue-router": "^5.7.2",
+    "vue-sonner": "^2.1.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
